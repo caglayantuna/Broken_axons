@@ -4,7 +4,7 @@ Final numbers from the image analysis, for the biology team. There are three fol
 
 | Folder | Question | Main result |
 |---|---|---|
-| `broken_axons` | Do BMI1 neurons have more axon breaks? | In cultured neurons, yes: 2.8 times more than SCR across 4 experiments (P = 0.013). In the new in vivo MAP2 images, Condition 1 has more breaks than Condition 2 (labels to be confirmed). |
+| `broken_axons` | Do BMI1 neurons have more axon breaks? | Yes. In cultured neurons 2.8 times more than SCR across 4 experiments (P = 0.013). In the in vivo MAP2 images 1.4 times more (P = 0.014). |
 | `spot_detection` | Do BMI1 neurons have more bright tubulin puncta? | Yes. 2.5 times more than SCR across 4 experiments (P < 0.001). |
 | `morphological_difference` | Does the shape of the neurons change? | In the mouse brain, BMI1 neurons sit in dense clusters. In isolated extensions they branch more and are thicker. Inside dense clusters no difference can be shown. |
 
@@ -22,7 +22,7 @@ Final numbers from the image analysis, for the biology team. There are three fol
 - A folder `original_csv` with the raw output files of the analysis, unchanged. They have many extra columns for technical checks. You do not need them to read the results.
 - A `README.md` that explains every column.
 
-The figures (Figure 1 to 3) and the methods text are one level up, in `paper_protocol/figures` and `Image_analysis_protocol.docx`. The code and notebooks of each analysis are in the result folders of the project (`results_with_Fast-Unet`, `results`, `results_2WPT`, `results_MAP2`, `results_dendrite_imaris`).
+The figures (Figure 1 to 4) and the methods text are one level up, in `paper_protocol/figures` and `Image_analysis_protocol.docx`. The code and notebooks of each analysis are in the result folders of the project (`results_with_Fast-Unet`, `results`, `results_2WPT`, `results_MAP2`, `results_dendrite_imaris`).
 
 ## Opening the files
 The files use a comma between columns and a dot for decimals. In Excel with French settings, use Data > From Text/CSV and choose "comma" and "dot", or the columns will not split correctly. An empty cell means there was not enough signal in that image to measure the value.
@@ -30,5 +30,5 @@ The files use a comma between columns and a dot for decimals. In Excel with Fren
 ## Important limits
 - Exp. 1 has only 4 SCR images, so its P value is weak.
 - The mouse-brain results come from **one** BMI1 mouse. They need more animals.
-- **MAP2 images: please help us.** The two conditions are called Condition 1 and Condition 2 because the labels were not given. Four of the nine Condition 2 images are the same files as in the `BMI1` folder, so Condition 2 is probably BMI1. Please confirm. The two conditions were also imaged with different microscope modes (see `broken_axons/README.md`).
+- **In vivo MAP2 images:** 13 SCR and 21 BMI1 images, imaged the same way. The effect is smaller than in the cultures, and the number of animals behind each group is not known.
 - In the dense clusters, neighbouring neurons cross and overlap. This adds branch points and widens the extensions, so dense values must not be compared with isolated values.
