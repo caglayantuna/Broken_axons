@@ -1,23 +1,35 @@
-condition,acquisition,image,confirmed_breaks_per_100um,confirmed_breaks,candidate_breaks,axon_length_um
-Condition 1,Regular confocal,New-01 2.czi,4.235,186,354,4392.0
-Condition 1,Regular confocal,New-01.czi,2.761,188,537,6809.0
-Condition 1,Regular confocal,New-02.czi,3.12,268,642,8589.0
-Condition 1,Regular confocal,New-03.czi,3.22,288,601,8943.0
-Condition 1,Regular confocal,New-04.czi,2.893,187,515,6464.0
-Condition 1,Regular confocal,New-05.czi,2.591,214,719,8260.0
-Condition 1,Regular confocal,New-06.czi,3.671,463,1117,12612.0
-Condition 1,Regular confocal,New-07.czi,1.696,46,150,2713.0
-Condition 1,Regular confocal,New-08.czi,2.497,59,165,2363.0
-Condition 1,Regular confocal,New-09.czi,3.189,51,95,1599.0
-Condition 1,Regular confocal,New-10.czi,3.633,87,168,2395.0
-Condition 1,Regular confocal,New-11.czi,5.413,86,146,1589.0
-Condition 1,Regular confocal,New-12.czi,4.709,181,276,3844.0
-Condition 2,Airyscan,New-01-Airyscan Processing-01.czi,3.309,55,121,1662.0
-Condition 2,Airyscan,New-03-Airyscan Processing-02.czi,3.53,99,231,2804.0
-Condition 2,Airyscan,New-04-Airyscan Processing-03.czi,2.492,56,126,2247.0
-Condition 2,Airyscan,New-05-Airyscan Processing-04.czi,2.449,41,102,1674.0
-Condition 2,Airyscan,New-06-Airyscan Processing-05.czi,3.126,9,20,288.0
-Condition 2,Airyscan,New-08-Airyscan Processing-06.czi,2.258,8,31,354.0
-Condition 2,Airyscan,New-09-Airyscan Processing-07.czi,1.582,2,5,126.0
-Condition 2,Airyscan,New-10-Airyscan Processing-08.czi,2.32,113,377,4870.0
-Condition 2,Airyscan,New-12-Airyscan Processing-09.czi,1.22,46,250,3771.0
+condition,image,z_planes,confirmed_breaks_per_100um,confirmed_breaks,candidate_breaks,axon_length_um
+SCR,New-01 2.czi,5,4.235,186,354,4392.0
+SCR,New-01.czi,5,2.761,188,537,6809.0
+SCR,New-02.czi,5,3.12,268,642,8589.0
+SCR,New-03.czi,7,3.22,288,601,8943.0
+SCR,New-04.czi,7,2.893,187,515,6464.0
+SCR,New-05.czi,6,2.591,214,719,8260.0
+SCR,New-06.czi,7,3.671,463,1117,12612.0
+SCR,New-07.czi,6,1.696,46,150,2713.0
+SCR,New-08.czi,5,2.497,59,165,2363.0
+SCR,New-09.czi,5,3.189,51,95,1599.0
+SCR,New-10.czi,6,3.633,87,168,2395.0
+SCR,New-11.czi,6,5.413,86,146,1589.0
+SCR,New-12.czi,5,4.709,181,276,3844.0
+BMI1,New-01.czi,6,6.013,533,1262,8865.0
+BMI1,New-02.czi,6,5.994,732,1362,12212.0
+BMI1,New-03.czi,6,5.806,495,991,8525.0
+BMI1,New-04.czi,6,1.292,81,724,6269.0
+BMI1,New-05.czi,6,2.151,142,745,6601.0
+BMI1,New-06.czi,7,5.143,226,449,4394.0
+BMI1,New-07.czi,6,7.808,742,1219,9504.0
+BMI1,New-08.czi,6,5.836,134,256,2296.0
+BMI1,New-09.czi,6,3.623,163,285,4498.0
+BMI1,New-10.czi,6,6.551,374,672,5709.0
+BMI1,New-11.czi,5,7.309,336,505,4597.0
+BMI1,New-12.czi,7,2.992,150,409,5013.0
+BMI1,New-13.czi,7,4.462,60,98,1345.0
+BMI1,New-14.czi,5,4.035,237,587,5873.0
+BMI1,New-15.czi,29,4.901,737,1688,15037.0
+BMI1,New-16.czi,7,3.281,79,156,2408.0
+BMI1,New-17.czi,7,4.893,319,630,6519.0
+BMI1,New-18.czi,8,5.029,301,552,5985.0
+BMI1,New-19.czi,10,4.046,202,476,4993.0
+BMI1,New-20.czi,10,3.158,99,239,3135.0
+BMI1,New-21.czi,8,3.332,141,379,4231.0

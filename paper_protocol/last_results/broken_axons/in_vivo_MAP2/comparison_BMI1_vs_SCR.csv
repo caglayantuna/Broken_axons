@@ -1,0 +1,4 @@
+measure,n_images_SCR,n_images_BMI1,mean_SCR,mean_BMI1,ratio_BMI1_over_SCR,P_Mann_Whitney
+Confirmed breaks per 100 µm (paper readout),13,21,3.3561,4.6503,1.3856,0.0145
+All candidate breaks per 100 µm,13,21,7.5008,10.061,1.3413,0.0006
+% of candidate breaks confirmed,13,21,44.7015,46.5671,1.0417,0.3568
