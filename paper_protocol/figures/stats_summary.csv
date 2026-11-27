@@ -16,3 +16,8 @@ Morphology (2WPT CZI),iso_pct_branches_swollen,"BMI1 vs SCR same mouse / vs SCR 
 Morphology (2WPT CZI),cell bodies,ID06902 scr,,,,,,,,,,,,,,,,6.0,1.0
 Morphology (2WPT CZI),cell bodies,ID06902 bmi1,,,,,,,,,,,,,,,,41.0,35.0
 Morphology (2WPT CZI),cell bodies,ID06914 scr,,,,,,,,,,,,,,,,25.0,18.0
+Axon breaks (in vivo MAP2),confirmed breaks per 100 µm,"BMI1 vs SCR (per image, Mann-Whitney)",21.0,13.0,,4.65031698301787,3.3560812159025804,,1.3856389890037923,0.014474927755513867,,,,4.893186826299144,3.1893718459882634,,,,
+Axon breaks (in vivo MAP2),all candidate breaks per 100 µm,"BMI1 vs SCR (per image, Mann-Whitney)",21.0,13.0,,10.060993398155112,7.500806883450181,,1.3413214810734215,0.0005870368570514968,,,,10.218076941989333,7.474800142965506,,,,
+Axon breaks (in vivo MAP2),axon length per image (µm),"BMI1 vs SCR (per image, Mann-Whitney)",21.0,13.0,,6095.706923825664,5428.468894278464,,1.1229145901988054,0.546871691306943,,,,5709.303519758597,4391.805664062499,,,,
+Axon breaks (in vivo MAP2),"confirmed breaks per 100 µm, without the 29-plane stack (BMI1 New-15)","BMI1 vs SCR (per image, Mann-Whitney)",20.0,13.0,,4.637772292539753,3.3560812159025804,,1.3819010906422526,0.019305348578232146,,,,,,,,,
+Axon breaks (in vivo MAP2),"confirmed breaks per 100 µm, bootstrap 95% interval of BMI1/SCR ratio","images resampled, 20,000 draws",,,,,,,1.3856389890037923,,1.11 to 1.71,,,,,,,,
